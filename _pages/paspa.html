@@ -1477,7 +1477,7 @@ nav: false
         <div class="section-heading">
           <div class="eyebrow">Video</div>
           <h2 id="demo-title">See PASPA in motion</h2>
-          <p>A narrated introduction, method animations, and speech-driven comparisons with prior methods.</p>
+          <p>See how PASPA models motion, compare gestures on BEAT2, and explore results for sequences up to 10 minutes long.</p>
         </div>
         <div class="video-card">
           <video
@@ -1486,24 +1486,25 @@ nav: false
             playsinline
             preload="metadata"
             poster="{{ '/assets/paspa/demo-poster.jpg' | relative_url }}"
-            aria-label="PASPA paper introduction and motion generation demo, 3 minutes 6 seconds"
+            aria-label="PASPA paper introduction and motion generation demo, 5 minutes 30 seconds"
           >
             <source src="{{ '/assets/video/paspa-demo.mp4' | relative_url }}" type="video/mp4" />
             Your browser does not support this video format.
           </video>
           <div class="video-caption">
             <span
-              ><strong>GT · PASPA · Semtalk · GestureLSM · EMAGE</strong><br />Original speech and comparison labels are preserved in the result
-              sequences.</span
-            ><span>3:06 · English narration</span>
+              ><strong>Ground Truth · PASPA · SemTalk · GestureLSM · EMAGE</strong><br />Compare gestures at the start and end of a 78-second speech
+              sequence.</span
+            ><span>5:30 · English subtitles</span>
           </div>
         </div>
         <div class="chapters" aria-label="Video chapters">
           <button class="chapter" data-time="0"><time>0:00</time>Introduction</button
-          ><button class="chapter" data-time="19"><time>0:19</time>Contributions</button
-          ><button class="chapter" data-time="31"><time>0:31</time>Method</button
-          ><button class="chapter" data-time="81"><time>1:21</time>50 s comparison</button
-          ><button class="chapter" data-time="131"><time>2:11</time>More results</button>
+          ><button class="chapter" data-time="48"><time>0:48</time>Architecture</button
+          ><button class="chapter" data-time="86"><time>1:26</time>Training &amp; rollout</button
+          ><button class="chapter" data-time="124"><time>2:04</time>Motion comparisons</button
+          ><button class="chapter" data-time="254"><time>4:14</time>Scaling</button
+          ><button class="chapter" data-time="286"><time>4:46</time>Benchmarks &amp; user study</button>
         </div>
       </section>
       <section class="section" id="method" aria-labelledby="method-title">
