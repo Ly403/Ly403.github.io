@@ -3,6 +3,17 @@
 
 @string{aps = {American Physical Society,}}
 
+@misc{qian2027aliveavatar,
+  title={Alive-Avatar: Streaming Audio-Video Avatar Generation with Persistent Identity},
+  author={Dongjun Qian and Linwei Dong and Yi Liu and Yifei Hu and Xindi Shang and Junqing Lin and Ying Guo and Jinlai Liu and Ke Hu and Tianjiu Yin},
+  abbr={ICLR},
+  additional_info={Accepted at the International Conference on Learning Representations (ICLR)},
+  year={2027},
+  selected={true},
+  note={Yi Liu is one of the three core developers of Alive-Avatar.},
+  abstract={Audio-video avatar generation is moving toward real-time, interactive streaming, where the core challenge is to sustain fast response, interactive control, and a persistent identity together over long sessions. We present ALIVE-AVATAR, a streaming audio-video avatar generation model that meets these demands. We first adapt the pretrained ALIVE base model through prompt-to-shot teacher forcing to enable promptable shot streaming for interactive control. Then, we design a distillation curriculum, initialized with consistency distillation and refined by our PCM-regularized DMD2, that attains high-quality generation in four sampling steps. At inference, our streaming pipeline uses Context Multiplicity Modulation to regulate attention to recent generated context, mitigating identity drift while retaining bounded historical memory. Together, these designs yield a four-step, 4-NFE model that, on our long-sequence benchmark, outperforms strong avatar baselines in identity consistency, face quality, and speech correctness, renders 480p audio-video at 24 fps faster than playback, and preserves identity even in one-hour rollouts. Building on ALIVE-AVATAR, we further construct a live-streaming agent that delivers planned content and answers viewer comments, demonstrating ALIVE-AVATAR's practicality for real-world avatar live streaming.},
+}
+
 @inproceedings{liu2026past,
   title={Past as State, Present as Attention: Persistent-State Blockwise Flow Matching for Long-Horizon Co-Speech Motion Generation},
   author={Yi Liu and Xiangyue Zhang and Jianfang Li and Jia Ma and Yisheng He and Jianqiang Ren},
